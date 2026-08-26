@@ -128,8 +128,8 @@ Email 與兩個連結中英共用。語系只影響：姓名、頁面文案、�
 | 中文姓名           | 珍妮                                                          |
 | 英文姓名           | Jenny Wei                                                     |
 | Email              | 帳號信箱是 `jennywei0102@gmail.com`，**未確認**是否印在名片上 |
-| LinkedIn URL       | 未提供                                                        |
-| GitHub URL         | 未提供                                                        |
+| LinkedIn URL       | https://www.linkedin.com/in/jenny-wei-38156b192/              |
+| GitHub URL         | https://github.com/Jenny-jw                                   |
 | 下載檔名要用的短名 | 未提供，預設用英文姓名轉 slug                                 |
 
 沒有這些資料前，實作會用明顯的佔位字（例如「你的名字」），不會猜職業或社交帳號。
